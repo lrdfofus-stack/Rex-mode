@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "rex",
+  "version": "0.1.0",
+  "name": "Rex Companion",
+  "description": "MVP companion mob Rex for Minecraft Java 1.21.1",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.rex.RexMod"
+    ],
+    "client": [
+      "com.example.rex.client.RexClientMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
