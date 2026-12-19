@@ -1,0 +1,13 @@
+{
+  "entity.rex.rex": "Рэкс",
+  "item.rex.rex_spawn_egg": "Яйцо призыва Рэкса",
+  "screen.rex.title": "Рэкс",
+  "button.rex.talk": "Поговорить",
+  "button.rex.follow": "Иди за мной",
+  "button.rex.wait": "Жди здесь",
+  "chat.rex.talk.1": "Рэкс: Я рядом. Если что — зови.",
+  "chat.rex.talk.2": "Рэкс: Всё спокойно. Идём дальше?",
+  "chat.rex.talk.3": "Рэкс: Держу ухо востро, можем двигаться.",
+  "chat.rex.follow": "Рэкс: Хорошо, я иду за тобой.",
+  "chat.rex.wait": "Рэкс: Понял, жду на месте."
+}
